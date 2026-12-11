@@ -1,4 +1,4 @@
-Day 39 focuses on building a repeatable client-acquisition system for an AI development service.
+Focuses on building a repeatable client-acquisition system for an AI development service.
 
 A strong developer profile alone does not create clients. Consistent, targeted outreach is required.
 
@@ -77,3 +77,7 @@ The prospect tracker is intentionally left open so real outreach activity can be
 
 - `CLIENT_ACQUISITION.md` — complete client-acquisition strategy and templates.
 - `README.md` — project overview.
+
+
+
+@ = https://github.com/foreverich4080-blip/My_Customers
